@@ -1,0 +1,101 @@
+
+========================================
+  8-SLOT SMART PARKING SIMULATOR (MIPS)
+
+========================================
+
+Menu:
+  1. Park a Car
+  2. Remove a Car
+  3. View Parking Status
+  4. Reset All Slots
+  5. Exit
+Enter choice (1-5): Enter slot number to PARK (1-8): 
+[OK] Car parked successfully in Slot 3.
+Memory Address : 0x10010000
+Parking Byte   : 00000100 (binary)
+Hex / Unsigned : 0x04  (decimal: 4)
+
+Menu:
+  1. Park a Car
+  2. Remove a Car
+  3. View Parking Status
+  4. Reset All Slots
+  5. Exit
+Enter choice (1-5): Enter slot number to PARK (1-8): 
+[OK] Car parked successfully in Slot 6.
+Memory Address : 0x10010000
+Parking Byte   : 00100100 (binary)
+Hex / Unsigned : 0x24  (decimal: 36)
+
+Menu:
+  1. Park a Car
+  2. Remove a Car
+  3. View Parking Status
+  4. Reset All Slots
+  5. Exit
+Enter choice (1-5): Enter slot number to PARK (1-8): 
+[OCCUPIED] Slot 3 is already occupied! No changes made.
+Memory Address : 0x10010000
+Parking Byte   : 00100100 (binary)
+Hex / Unsigned : 0x24  (decimal: 36)
+
+Menu:
+  1. Park a Car
+  2. Remove a Car
+  3. View Parking Status
+  4. Reset All Slots
+  5. Exit
+Enter choice (1-5): Enter slot number to REMOVE (1-8): 
+[OK] Car removed successfully from Slot 3.
+Memory Address : 0x10010000
+Parking Byte   : 00100000 (binary)
+Hex / Unsigned : 0x20  (decimal: 32)
+
+Menu:
+  1. Park a Car
+  2. Remove a Car
+  3. View Parking Status
+  4. Reset All Slots
+  5. Exit
+Enter choice (1-5): 
+--- PARKING LOT STATUS ---
+  Slot 1 (bit 0): [FREE]
+  Slot 2 (bit 1): [FREE]
+  Slot 3 (bit 2): [FREE]
+  Slot 4 (bit 3): [FREE]
+  Slot 5 (bit 4): [FREE]
+  Slot 6 (bit 5): [OCCUPIED]
+  Slot 7 (bit 6): [FREE]
+  Slot 8 (bit 7): [FREE]
+
+Slots  (8->1):  8 7 6 5 4 3 2 1
+Bits   (7->0):  0 0 1 0 0 0 0 0 
+Occupied: 1 / 8  |  Free: 7
+----------------------------------------
+Memory Address : 0x10010000
+Parking Byte   : 00100000 (binary)
+Hex / Unsigned : 0x20  (decimal: 32)
+
+Menu:
+  1. Park a Car
+  2. Remove a Car
+  3. View Parking Status
+  4. Reset All Slots
+  5. Exit
+Enter choice (1-5): Enter slot number to PARK (1-8): 
+[ERROR] Invalid slot number! Please enter a value from 1 to 8.
+Memory Address : 0x10010000
+Parking Byte   : 00100000 (binary)
+Hex / Unsigned : 0x20  (decimal: 32)
+
+Menu:
+  1. Park a Car
+  2. Remove a Car
+  3. View Parking Status
+  4. Reset All Slots
+  5. Exit
+Enter choice (1-5): 
+Exiting Smart Parking Simulator. Goodbye!
+
+

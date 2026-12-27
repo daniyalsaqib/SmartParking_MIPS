@@ -1,0 +1,6 @@
+*.asm -text
+*.txt -text
+*.jar binary
+*.png binary
+*.PNG binary
+*.docx binary
