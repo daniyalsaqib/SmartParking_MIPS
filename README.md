@@ -140,17 +140,20 @@ MARS's built-in `syscall 5` (`read_int`) crashes with a fatal runtime error if a
 
 ```text
 SmartParking_MIPS/
-├── README.md                              ← You are here!
-├── Mars4_5.jar                            ← MIPS Assembler & Runtime Simulator (4.5)
+├── README.md                                  ← You are here!
+├── Mars4_5.jar                                ← MIPS Assembler & Runtime Simulator (4.5)
 ├── src/
-│   └── parking_simulator.asm              ← Full 690-line ASCII MIPS source (SHA-256 verified)
+│   └── parking_simulator.asm                  ← Full 690-line ASCII MIPS source (SHA-256 verified)
 ├── docs/
-│   ├── full_test_log.txt                  ← 12 / 12 automated headless test suite output
-│   ├── test_run_output.txt                ← Verification run log
-│   ├── Form_B_Checkpoint_Report.docx      ← Project checkpoint report
-│   ├── Form_C_Design_Note.docx            ← 2-page technical design note & trade-offs
-│   └── Form_D_Contribution_Statement.docx ← Group contribution breakdown
-└── screenshots/                           ← 12 live MARS 4.5 GUI captures (0x00 → 0xFF)
+│   ├── COAL Fall 26 - Project Kit.pdf         ← CS2032 Fall 26 project kit
+│   ├── Form A_ Project Proposal.docx          ← Initial project proposal
+│   ├── Form_B_Checkpoint_Report.docx          ← Project checkpoint report
+│   ├── Form_C_Design_Note.docx                ← 2-page technical design note & trade-offs
+│   ├── Form_D_Contribution_Statement.docx     ← Group contribution breakdown
+│   ├── SmartParking_MIPS_Handover_Manual.pdf  ← Handover manual
+│   ├── full_test_log.txt                      ← 12 / 12 automated headless test suite output
+│   └── test_run_output.txt                    ← Verification run log
+└── screenshots/                               ← 12 live MARS 4.5 GUI captures (0x00 → 0xFF)
 ```
 
 ---
